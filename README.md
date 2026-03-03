@@ -1,0 +1,1 @@
+# numpy-scores-assignment
